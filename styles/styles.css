@@ -11,7 +11,7 @@
 body {
     margin: 0;
     background-color: #0b0f0b;
-    background-image: url("images/resort.png");
+    background-image: url("../images/resort.png");
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
@@ -317,6 +317,45 @@ main p.section-label {
     margin-left: auto;
     margin-right: auto;
 }
+.countdown-section {
+    padding: 40px 24px;
+    text-align: center;
+    background-color: #172219;
+    border: 1px solid #383c32;
+}
+.countdown-section h2 {
+    margin-bottom: 15px;
+}
+.countdown-section > p:not(.section-label) {
+    max-width: 700px;
+    margin-right: auto;
+    margin-left: auto;
+}
+.countdown-section .event-datetime {
+    color: #d2ad72;
+    font-weight: bold;
+}
+#countdown {
+    max-width: 700px;
+    margin: 25px auto 0;
+    padding: 22px;
+    color: #f4eee3;
+    background-color: #0b100c;
+    border: 1px solid #4a402f;
+    border-radius: 4px;
+}
+#countdown h3 {
+    margin: 0 0 10px;
+    color: #d2ad72;
+    font-size: 20px;
+}
+#timer {
+    margin: 0;
+    color: #f4eee3;
+    font-size: clamp(20px, 4vw, 30px);
+    font-weight: bold;
+    line-height: 1.5;
+}
 /* INDIVIDUAL ROOM PAGES */
 /* WHY: Styles the descriptions on Bloom Villa
    and Canopy Suite pages. */
@@ -570,6 +609,35 @@ main p.section-label {
 .contact-info h3 {
     color: #d2ad72;
 }
+.map-section {
+    margin-top: 35px;
+    padding: 28px;
+    background-color: #172219;
+    border: 1px solid #383c32;
+}
+.map-section h2 {
+    color: #f4eee3;
+}
+.map-address {
+    margin-bottom: 20px;
+    color: #c5c1b6;
+}
+#map {
+    width: 100%;
+    max-width: 900px;
+    height: 400px;
+    margin: 20px auto 0;
+    border: 1px solid #a9a28f;
+    z-index: 0;
+}
+@media (max-width: 600px) {
+    .map-section {
+        padding: 20px 14px;
+    }
+    #map {
+        height: 300px;
+    }
+}
 /* FOOTER */
 footer {
     padding: 30px 20px;
@@ -706,4 +774,68 @@ footer a:hover {
 .celebration-message .section-label {
     color: #d2ad72;
     letter-spacing: 3px;
+}
+
+
+/* RESPONSIVE LAYOUTS */
+@media (max-width: 700px) {
+    main {
+        padding: 24px;
+    }
+    main h1 {
+        font-size: 32px;
+    }
+    main h2 {
+        font-size: 27px;
+    }
+    .gallery-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .stay-container,
+    .amenities-list {
+        grid-template-columns: 1fr;
+    }
+    .room-gallery .slide img {
+        height: 340px;
+    }
+}
+@media (max-width: 460px) {
+    #wrapper {
+        max-width: 100%;
+        margin: 0 auto;
+        border-right: 0;
+        border-left: 0;
+    }
+    header {
+        padding: 18px;
+    }
+    nav ul {
+        gap: 2px;
+        padding: 8px 4px;
+    }
+    nav a,
+    nav a:link,
+    nav a:visited {
+        padding: 9px 8px;
+        font-size: 11px;
+    }
+    main {
+        padding: 18px;
+    }
+    main h1 {
+        font-size: 28px;
+    }
+    main h2 {
+        font-size: 24px;
+    }
+    .gallery-container {
+        grid-template-columns: 1fr;
+    }
+    .room-gallery .slide img {
+        height: 270px;
+    }
+    .music-player {
+        right: 10px;
+        bottom: 10px;
+    }
 }
