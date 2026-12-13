@@ -14,6 +14,17 @@
     <!-- MAIN STYLESHEET -->
     <link rel="stylesheet" href="styles/styles.css">
 
+    <!-- LEAFLET MAP STYLES -->
+    <link rel="stylesheet"
+          href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+          integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+          crossorigin="">
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+            integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+            crossorigin=""
+            defer></script>
+    <script src="scripts/mapapi.js" defer></script>
+
     <!-- FIREWORKS STYLING -->
     <style>
         .inquiry-celebration[hidden] {
@@ -77,40 +88,13 @@
 
     <nav>
         <ul>
-            <li>
-                <a href="index.html">Home</a>
-            </li>
-
-            <li>
-                <a href="rooms/bloom-villa.html">
-                    Bloom Villa
-                </a>
-            </li>
-
-            <li>
-                <a href="rooms/canopy-suite.html">
-                    Canopy Suite
-                </a>
-            </li>
-
-            <li>
-                <a href="rooms/amenities.html">
-                    Amenities
-                </a>
-            </li>
-
-            <li>
-                <a href="events/weekend.html">
-                    Events
-                </a>
-            </li>
-
-            <li>
-                <a href="contact.html"
-                   aria-current="page">
-                    Contact
-                </a>
-            </li>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="rooms/luxury-stays.html">Luxury Stays</a></li>
+            <li><a href="rooms/bloom-villa.html">Bloom Villa</a></li>
+            <li><a href="rooms/canopy-suite.html">Canopy Suite</a></li>
+            <li><a href="rooms/amenities.html">Amenities</a></li>
+            <li><a href="events/weekend.html">Events</a></li>
+            <li><a href="contact.html" aria-current="page">Contact</a></li>
         </ul>
     </nav>
 
@@ -338,6 +322,17 @@
             <h3>Availability</h3>
 
             <p>Open Daily</p>
+
+            <div class="map-section">
+                <p class="section-label">VISIT US</p>
+                <h2>Find Bloom Creative Resort</h2>
+                <p class="map-address">
+                    129 W Palace Ave, Santa Fe, NM 87501
+                </p>
+                <div id="map"
+                     role="application"
+                     aria-label="Interactive map showing Bloom Creative Resort in Santa Fe, New Mexico"></div>
+            </div>
 
         </section>
 
