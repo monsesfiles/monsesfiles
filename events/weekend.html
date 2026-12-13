@@ -17,6 +17,7 @@
 
     <!-- MAIN STYLESHEET -->
     <link rel="stylesheet" href="../styles/styles.css">
+    <script src="../scripts/countdown.js" defer></script>
 
 </head>
 
@@ -46,48 +47,15 @@
          ===================================== -->
 
     <nav>
-
         <ul>
-
-            <li>
-                <a href="../index.html">
-                    Home
-                </a>
-            </li>
-
-            <li>
-                <a href="../rooms/bloom-villa.html">
-                    Bloom Villa
-                </a>
-            </li>
-
-            <li>
-                <a href="../rooms/canopy-suite.html">
-                    Canopy Suite
-                </a>
-            </li>
-
-            <li>
-                <a href="../rooms/amenities.html">
-                    Amenities
-                </a>
-            </li>
-
-            <li>
-                <a href="weekend.html"
-                   aria-current="page">
-                    Events
-                </a>
-            </li>
-
-            <li>
-                <a href="../contact.html">
-                    Contact
-                </a>
-            </li>
-
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../rooms/luxury-stays.html">Luxury Stays</a></li>
+            <li><a href="../rooms/bloom-villa.html">Bloom Villa</a></li>
+            <li><a href="../rooms/canopy-suite.html">Canopy Suite</a></li>
+            <li><a href="../rooms/amenities.html">Amenities</a></li>
+            <li><a href="weekend.html" aria-current="page">Events</a></li>
+            <li><a href="../contact.html">Contact</a></li>
         </ul>
-
     </nav>
 
 
@@ -210,6 +178,39 @@
 
             <img src="../images/Tropical Sunset Resort Music Festival.png"
                  alt="Event and gathering space at Bloom Creative Resort">
+
+        </section>
+
+
+        <!-- =====================================
+             UPCOMING SPECIAL EVENT COUNTDOWN
+             ===================================== -->
+
+        <section class="countdown-section"
+                 aria-labelledby="festival-title">
+
+            <p class="section-label">
+                UPCOMING SPECIAL EVENT
+            </p>
+
+            <h2 id="festival-title">
+                Tropical Sunset Resort Music Festival
+            </h2>
+
+            <p>
+                Join us for an afternoon of tropical music,
+                sunset views, and celebration at Bloom Creative Resort.
+            </p>
+
+            <p class="event-datetime">
+                Tuesday, January 19, 2027 at 2:00 PM Central Time
+            </p>
+
+            <div id="countdown"
+                 aria-label="Countdown to the Tropical Sunset Resort Music Festival">
+                <h3>Time until the festival</h3>
+                <p id="timer" role="timer" aria-live="off">Loading countdown...</p>
+            </div>
 
         </section>
 
@@ -338,7 +339,7 @@
 
         <br>
 
-        <a href="mailto:mmmones@gmail.com">
+        <a href="mailto:mmmontes@amarillocollege.com">
             Contact the Website Designer
         </a>
 
